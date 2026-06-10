@@ -1,0 +1,18 @@
+## Visual Studio Cache and Settings
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build Outputs (Compiled files)
+bin/
+obj/
+
+## Rider / Resharper / VSCode settings (if any)
+.idea/
+.vscode/
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
